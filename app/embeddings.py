@@ -3,7 +3,11 @@ import numpy as np
 import spacy
 
 # Load spaCy model with word vectors
-_NLP = spacy.load("en_core_web_md")
+# _NLP = spacy.load("en_core_web_md")
+
+import en_core_web_md
+_NLP = en_core_web_md.load()
+
 
 def embed_word(word: str) -> List[float]:
     """
